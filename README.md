@@ -6,7 +6,7 @@ I’m a software developer  in ASP.NET, .NET, Angular, React, Next.js, and more.
 
 I’ve also i know with, C++, and Node.js, and currently, I'm exploring RabbitMQ/Kafka, and Spring Boot-Java for diversity.
 
-WEB:https://k4rpenko-web.vercel.app/
+WEB:https://k4rpenko.com
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=k4rpenko&show_icons=true)
 ## Frontend
